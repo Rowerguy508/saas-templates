@@ -1,0 +1,26 @@
+{
+  "name": "saas-templates-local-business",
+  "version": "1.0.0",
+  "description": "Local business SaaS template with subscriptions",
+  "main": "backend/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "npm run build:backend && npm run build:frontend",
+    "build:backend": "cd backend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "deploy": "npx vercel --prod",
+    "setup": "node setup.js"
+  },
+  "keywords": [
+    "saas",
+    "template",
+    "subscription",
+    "local-business",
+    "stripe",
+    "supabase"
+  ],
+  "author": "Claude VOTT",
+  "license": "MIT"
+}
